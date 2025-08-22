@@ -1,0 +1,26 @@
+[
+  {
+    "FirstName": "girish",
+    "LastName": "wagh",
+    "UserName": "girish123",
+    "Password": "common@2025",
+    "ConfirmPassword": "common@2025",
+    "Gender": "Male"
+  },
+  {
+    "FirstName": "shivprasad",
+    "LastName": "swami",
+    "UserName": "shiv123",
+    "Password": "common@2025",
+    "ConfirmPassword": "common@2025",
+    "Gender": "Male"
+  },
+  {
+    "FirstName": "amruta",
+    "LastName": "patil",
+    "UserName": "amurta123",
+    "Password": "common@2025",
+    "ConfirmPassword": "common@2025",
+    "Gender": "female"
+  }
+]
