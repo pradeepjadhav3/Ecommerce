@@ -12,7 +12,7 @@ import utils.LoggerUtils;
 
 public class RegisterAndLoginTest  extends BaseTest {
 
-    @Test(priority=1,description="this is test case used to to the registration",dataProvider = "RegistrationData", dataProviderClass = ExcelUtils.class)
+    @Test(priority=1,description="this is test case used to to the registration.",dataProvider = "RegistrationData", dataProviderClass = ExcelUtils.class)
     public void registerNewUser(String firstName, String lastName, String userName, String password, String confirmPassword, String gender) {
         RegisterPageObject regPage = new RegisterPageObject(driver);
      //   LoginPage loginPage=new LoginPage(driver);
